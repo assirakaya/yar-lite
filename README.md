@@ -1,10 +1,18 @@
 # yar-lite
+(Yet Another Radiko)[https://github.com/hldh214/yar] projesinin Antigravity ile, düşük kaynak/yerel kullanım hedefi gözetilerek düzenlenmiş halidir. 
+
+Orijinal proje web üzerinden Japonya'daki radyoları dinlemek için geliştirilmiştir. 
+yar-lite ise terminal (TUI) ve system tray (Linux) üzerinde çalışacak şekilde düzenlenmiştir. 
+
+
+**NOT:** Orijinal projenin sahibi uygulamanın yalnızca kişisel kullanım için olduğunu belirtmektedir. Esas kodlar değişmediği için yar-lite'ı da yalnızca kişisel kullanım için tercih etmenizi rica ederiz.
+
 
 Radiko canlı radyo yayınları için **sıfır dış bağımlılıklı, tek Go binary** (~7,7 MB) yerel HLS proxy (Mod B) ve terminal oynatıcı (Mod A).
 
 - **Arka plan proxy RAM tüketimi:** ~12,5 MB RSS (`16 MiB` Go bellek limiti)
 - **Canlı yayın dinlerken toplam RAM (`yar-lite` + `mpv`):** ~35–45 MB
-- **Her istasyon için kalıcı tekil URL:** `http://127.0.0.1:8787/live/<ISTASYON_ID>.m3u8`
+- **Her istasyon için kalıcı tekil URL:** `http://127.0.0.1:8787/live/<ISTASYON_ID>.m3u8`  // .m3u8 url'leri yerel kullanım içindir. 'yar-lite serve' arka planda çalışmazken linkler de yayına bağlanamayacaktır.
 - **Otomatik token yenileme:** Radiko'nun 90 dakikalık `X-Radiko-AuthToken` oturumunu arka planda kesintisiz yeniler.
 
 ## Kurulum
