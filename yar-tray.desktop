@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Yar Tray (Radiko)
+GenericName=Internet Radio
+Comment=Radiko canlı radyo sistem tepsisi oynatıcısı (yar-tray)
+Exec=yar-tray
+Icon=audio-x-generic
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+Keywords=radio;radiko;yar;japanese;music;
+StartupNotify=false

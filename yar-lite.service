@@ -1,0 +1,15 @@
+[Unit]
+Description=yar-lite - Hafif yerel Radiko HLS proxy servisi
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/yar-lite serve --addr 127.0.0.1:8787
+Restart=on-failure
+RestartSec=3
+MemoryMax=48M
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
