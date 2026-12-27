@@ -1,5 +1,5 @@
 # yar-lite
-(Yet Another Radiko)[https://github.com/hldh214/yar] projesinin Antigravity ile, düşük kaynak/yerel kullanım hedefi gözetilerek düzenlenmiş halidir. 
+[Yet Another Radiko](https://github.com/hldh214/yar) projesinin Antigravity ile, düşük kaynak/yerel kullanım hedefi gözetilerek düzenlenmiş halidir. 
 
 Orijinal proje web üzerinden Japonya'daki radyoları dinlemek için geliştirilmiştir. 
 yar-lite ise terminal (TUI) ve system tray (Linux) üzerinde çalışacak şekilde düzenlenmiştir. 
